@@ -1,0 +1,6 @@
+
+# Ignore compiled Java files
+*.class
+
+# Ignore generated backup files
+inventory_backup_*.txt
